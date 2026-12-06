@@ -5,21 +5,21 @@
 class Iris < Formula
   desc "A highly customizable, blazing fast and context-aware CLI autocomplete/navigation tool"
   homepage "https://github.com/versenilvis/iris"
-  version "0.8.1"
+  version "0.8.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/versenilvis/IRIS/releases/download/v0.8.1/iris_darwin_amd64.tar.gz"
-      sha256 "b1ab946c9ca254277f58080688394a2d0e9332d228d7c36042c4aa1ac0367dc5"
+      url "https://github.com/versenilvis/IRIS/releases/download/v0.8.2/iris_darwin_amd64.tar.gz"
+      sha256 "c0cbaa842fd532080f039d1c37fe0cf6ed4d314d4f966b218e5a8f4d553266d5"
 
       define_method(:install) do
         bin.install "iris"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/versenilvis/IRIS/releases/download/v0.8.1/iris_darwin_arm64.tar.gz"
-      sha256 "5d09b82fde2af8fb955c405038a73d9617fd838164aedbda31f0bffd49fe0b06"
+      url "https://github.com/versenilvis/IRIS/releases/download/v0.8.2/iris_darwin_arm64.tar.gz"
+      sha256 "d5c8b8a58c85514a2eaa2fe945154b1ea9e10f60498b2d97903084ce0ced48c3"
 
       define_method(:install) do
         bin.install "iris"
@@ -29,15 +29,15 @@ class Iris < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/versenilvis/IRIS/releases/download/v0.8.1/iris_linux_amd64.tar.gz"
-      sha256 "e05b2cf6d71f306672bfbe85bfab1993d43a8bfca6c6822e52560567cf10fb34"
+      url "https://github.com/versenilvis/IRIS/releases/download/v0.8.2/iris_linux_amd64.tar.gz"
+      sha256 "ad222705504012387a4394c5c910551e6faf93f48ee8720bf10cb4c2b9fb49b0"
       define_method(:install) do
         bin.install "iris"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/versenilvis/IRIS/releases/download/v0.8.1/iris_linux_arm64.tar.gz"
-      sha256 "a238401d598b2798e6892390239cd70aa899bda8e564db6de6f8c5076ba53bdb"
+      url "https://github.com/versenilvis/IRIS/releases/download/v0.8.2/iris_linux_arm64.tar.gz"
+      sha256 "d5fd6446d8698f3062687ddf9c88770ff40ec675eae336cd5ec0be23df8ac294"
       define_method(:install) do
         bin.install "iris"
       end
